@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Com O que Gastei? | Economia Inteligente</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://tailwindcss.com"></script>
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+     <link rel="icon" type="image/png" href="./img/logo icon.png">
+    <link rel="stylesheet" href="./css/style.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-[#FAF7F2] min-h-screen flex flex-col antialiased text-gray-800">
+
+   
+     <!-- NAV BAR -->
+    <header class="relative w-full bg-gradient-to-r from-indigo-950 via-sky-300 to-indigo-950 shadow-md">
+        <!-- Container Centralizador -->
+        <div class="max-w-[1440px] w-full mx-auto px-6 md:px-20 py-5 flex items-center justify-between">
+            
+            <!-- Logo -->
+            <div class="flex items-center">
+                <a href="#" aria-label="Página Inicial" class="block">
+                    <img class="w-14 h-auto logo object-contain" src="./img/logo icon.png" alt="Logo icon">
+                </a>
+            </div>
+
+            <!-- Menu de Navegação Alinhado Verticalmente -->
+            <nav class="bg-[#1C1683]/80 backdrop-blur-sm px-6 py-3 rounded-xl flex items-center justify-center space-x-8 shadow-lg border border-white/10 self-center">
+                <a href="#" class="group text-white text-xs font-bold tracking-wider uppercase relative py-1 transition-colors hover:text-sky-200 block">
+                    Home
+                    <span class="absolute bottom-0 left-0 w-0 h-[2px] bg-white transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="#" class="group text-white text-xs font-bold tracking-wider uppercase relative py-1 transition-colors hover:text-sky-200 block">
+                    Entrar
+                    <span class="absolute bottom-0 left-0 w-0 h-[2px] bg-white transition-all duration-300 group-hover:w-full"></span>
+                </a>
+            </nav>
+        </div>
+
+        <!-- Linha com Blur sutil -->
+        <div class="absolute bottom-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-white/30 to-transparent opacity-60"></div>
+    </header>
+
+    <!-- PRINCIPAL -->
+    <main class="flex-1 max-w-[1440px] w-full mx-auto px-6 md:px-20 py-12 md:py-20 flex flex-col lg:flex-row items-center lg:items-start justify-between gap-12 lg:gap-16">
+
+        <!-- COLUNA DA ESQUERDA -->
+        <div class="w-full lg:w-1/2 flex flex-col space-y-8 lg:space-y-12 py-2 justify-start text-center lg:text-left">
+            <h1 class="text-4xl md:text-5xl lg:text-[54px] font-bold text-black leading-[1.15] tracking-tight max-w-lg mx-auto lg:mx-0">
+                Controle seus gastos e invista com inteligência, tudo em um só lugar.
+            </h1>
+
+            <!-- Logo de Destaque Main -->
+            <div class="w-[380px] mx-auto lg:mx-0">
+                <img class="w-full h-auto object-contain" src="./img/ChatGPT Image 27 de abr. de 2026, 02_15_20 - Copia.png" alt="Destaque da marca">
+            </div>
+        </div>
+
+        
+        <div class="w-full lg:w-[540px] shrink-0">
+            <div class="bg-[#0B1561] rounded-3xl p-8 md:p-10 pt-12 pb-12 shadow-2xl relative border border-white/5">
+
+                <h2 class="text-white text-3xl font-semibold tracking-wide mb-2">Crie sua conta</h2>
+                <p class="text-gray-400 text-xs font-light mb-10">É rápido, grátis e leva menos de 5 minutos</p>
+
+                <!-- FORMULÁRIO -->
+                <form id="formCadastro" class="space-y-6" novalidate>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        
+                        <div class="flex flex-col space-y-2">
+                            <label for="nome" class="text-white text-xs font-medium tracking-wide">Nome completo</label>
+                            <input type="text" id="nome" required placeholder="Digite seu nome completo"
+                                class="w-full bg-white text-gray-800 placeholder-gray-400 text-xs rounded-xl py-3.5 px-4 border-2 border-transparent outline-none focus:border-[#00FF66] transition-all">
+                        </div>
+
+                        
+                        <div class="flex flex-col space-y-2">
+                            <label for="nascimento" class="text-white text-xs font-medium tracking-wide">Data de nascimento</label>
+                            <input type="text" id="nascimento" required placeholder="DD / MM / AAAA" maxlength="10"
+                                class="w-full bg-white text-gray-800 placeholder-gray-400 text-center text-xs rounded-xl py-3.5 px-4 border-2 border-transparent outline-none focus:border-[#00FF66] transition-all">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        
+                        <div class="flex flex-col space-y-2">
+                            <label for="cpf" class="text-white text-xs font-medium tracking-wide">CPF</label>
+                            <input type="text" id="cpf" required placeholder="000.000.000-00" maxlength="14"
+                                class="w-full bg-white text-gray-800 placeholder-gray-400 text-center text-xs rounded-xl py-3.5 px-4 border-2 border-transparent outline-none focus:border-[#00FF66] transition-all">
+                        </div>
+
+                        
+                        <div class="flex flex-col space-y-2">
+                            <label for="celular" class="text-white text-xs font-medium tracking-wide">Celular</label>
+                            <input type="text" id="celular" required placeholder="(00) 00000-0000" maxlength="15"
+                                class="w-full bg-white text-gray-800 placeholder-gray-400 text-xs rounded-xl py-3.5 px-4 border-2 border-transparent outline-none focus:border-[#00FF66] transition-all">
+                        </div>
+                    </div>
+
+                    <!-- CONCLUIR -->
+                    <div class="pt-4">
+                        <button type="submit"
+                            class="w-full bg-[#00FF66] hover:bg-[#00E65C] text-slate-950 font-bold py-4 px-6 rounded-xl flex items-center justify-center space-x-2 transition-all transform active:scale-[0.98] shadow-lg shadow-[#00FF66]/10">
+                            <span class="text-sm tracking-wide">Concluir</span>
+                            <svg xmlns="http://w3.org" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="w-full bg-[#FAF7F2] border-t border-gray-200/60 mt-auto">
+        <div class="max-w-[1440px] w-full mx-auto px-6 md:px-20 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p class="text-gray-500 text-xs">
+                &copy; 2026 Com O que Gastei? Todos os direitos reservados.
+            </p>
+            <div class="flex items-center space-x-6 text-xs text-gray-400">
+                <a href="#" class="hover:text-gray-600 transition-colors">Termos de Uso</a>
+                <a href="#" class="hover:text-gray-600 transition-colors">Políticas de Privacidade</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
